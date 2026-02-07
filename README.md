@@ -1,0 +1,1 @@
+Paediatric major trauma cognitive aid—essentially a quick-reference calculation sheet used during paediatric trauma resuscitation and simulation.
